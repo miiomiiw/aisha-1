@@ -1,11 +1,9 @@
 #include <iostream>
+#include "form.h"
+
 
 int main(){
-    std::cout << "hello aisha!\n";
-    std::cout << "hello amirali!\n";
-
-    std::string a; std::cin >> a;
-
+    std::cout << "hello amirali";
+    Form::GetForm();
     return 0;
-
 }
